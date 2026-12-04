@@ -64,6 +64,13 @@ Aviso de que está lleno
 ![](capturas/app_06_lleno.png)
 
 
+Evidencia del ciclo TDD
+
+Rojo: las pruebas se escriben primero y fallan. Al correr flutter test con lib/ todavía vacía, nada compila.
+
+![](capturas/error_01_rojo_no_compila.png)
+
+
 Pruebas de escritorio
 
 Se corrieron en Visual Studio Code con el comando flutter test. Cada captura muestra el archivo de prueba abierto y, en la terminal, el nombre de cada prueba y el resultado. En total son 74 pruebas y todas pasan.
